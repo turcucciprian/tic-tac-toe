@@ -1,0 +1,40 @@
+# Set default behaviour, treat all files as text unless specified
+* text=auto
+
+# Normalize line endings for common text files
+*.html text eol=lf
+*.css  text eol=lf
+*.js   text eol=lf
+*.json text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+
+# Binary files — keep them as-is
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.gz  binary
+
+# Node modules (if present) should be treated as binary to avoid normalization
+node_modules/** -text
+
+# Prevent merge conflicts on lockfiles by treating as text
+package-lock.json text eol=lf
+
+# Ensure shell scripts keep LF
+*.sh text eol=lf
+
+# Windows executables
+*.exe binary
+*.dll binary
+
+# Fonts
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary

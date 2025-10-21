@@ -1,0 +1,30 @@
+# Node (if you add tooling)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Python
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary
+*.tmp
+*.swp
+
+# Build output
+dist/
+build/
+
+# Local server PID
+*.pid
